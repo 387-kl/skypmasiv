@@ -30,7 +30,7 @@ public class Main {
         for (int index = 0; index < arr.length; index++) {
             arr[index] = +1;
             if (index == arr.length - 1) {
-                System.out.println(arr[index]);
+                System.out.println(Arrays.toString(arr));
                 break;
             }
         }
